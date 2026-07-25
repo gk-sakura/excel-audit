@@ -1,0 +1,26 @@
+# Go
+bin/
+build/bin/*
+!build/bin/
+!build/bin/go.mod
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Wails / frontend
+frontend/node_modules/
+frontend/dist/*
+!frontend/dist/.gitkeep
+frontend/package.json.md5
+wailsjs/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Local generated Excel files
+输出结果/
+考勤表/
+*.inspect.ndjson
